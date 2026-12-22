@@ -2,12 +2,11 @@ class Solution {
 public:
     int findNumbers(vector<int>& nums) {
         int n = nums.size();
-        int cnt = 0;
+        int count = 0;
         for(int i=0;i<n;i++){
-            string str = to_string(nums[i]);
-            int d = str.length();
-            if(d%2==0) cnt++;
+            int s = to_string(nums[i]).length();
+            if(s%2==0) count++;
         }
-        return cnt;
+        return count;
     }
 };
