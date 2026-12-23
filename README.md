@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0126-word-ladder-ii) |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0059-spiral-matrix-ii) |
@@ -353,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -522,6 +525,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0169-majority-element) |
