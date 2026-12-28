@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0509-fibonacci-number) |
@@ -456,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0523-continuous-subarray-sum) |
@@ -688,6 +690,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/swapnilpatil1609/Data-Structure-and-Algorithm/tree/master/0509-fibonacci-number) |
 ## Bucket Sort
 |  |
