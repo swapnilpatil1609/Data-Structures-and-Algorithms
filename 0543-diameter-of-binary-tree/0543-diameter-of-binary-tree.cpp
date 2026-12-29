@@ -11,19 +11,16 @@
  */
 class Solution {
 public:
-    int ht(TreeNode* root){
+    int ht(TreeNode* root , int &dia){
         if(root==NULL) return 0;
-        int lh = ht(root->left);
-        int rh = ht(root->right);
+        int lh = ht(root->left,dia);
+        int rh = ht(root->right,dia);
+        dia = max(dia,lh+rh);
         return 1 + max(lh,rh);
     }
     int diameterOfBinaryTree(TreeNode* root) {
-        if(root==NULL) return 0;
-        int leftH = ht(root->left);
-        int rightH = ht(root->right);
-        int curr = leftH + rightH;
-        int l = diameterOfBinaryTree(root->left);
-        int r = diameterOfBinaryTree(root->right);
-        return max({curr,l,r});
+        int dia = 0;
+        ht(root,dia);
+        return dia;
     }
 };
