@@ -11,15 +11,14 @@
  */
 class Solution {
 public:
-    bool isSymmericH(TreeNode* left,TreeNode* right){
+    bool h(TreeNode* left,TreeNode* right){
         if(left==NULL && right==NULL) return true;
         if(left==NULL || right==NULL) return false;
         if(left->val != right->val) return false;
-        return isSymmericH(left->left,right->right) &&
-                isSymmericH(left->right,right->left);
+        return (h(left->left,right->right) && h(left->right,right->left));
     }
     bool isSymmetric(TreeNode* root) {
         if(root==NULL) return true;
-        return isSymmericH(root->left,root->right);
+        return h(root->left,root->right);
     }
 };
