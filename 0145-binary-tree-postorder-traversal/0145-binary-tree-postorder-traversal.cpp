@@ -1,5 +1,4 @@
-
-	/**
+/**
  * Definition for a binary tree node.
  * struct TreeNode {
  *     int val;
@@ -12,15 +11,15 @@
  */
 class Solution {
 public:
-    void postorderFunc(vector<int> &postorder,TreeNode* root){
+    void dfs(vector<int> &ans, TreeNode* root){
         if(root==NULL) return;
-        postorderFunc(postorder,root->left);
-        postorderFunc(postorder,root->right);
-        postorder.push_back(root->val);
+        dfs(ans,root->left);
+        dfs(ans,root->right);
+        ans.push_back(root->val);
     }
     vector<int> postorderTraversal(TreeNode* root) {
-        vector<int> postorder;
-        postorderFunc(postorder,root);
-        return postorder;
+        vector<int> ans;
+        dfs(ans,root);
+        return ans;
     }
 };
