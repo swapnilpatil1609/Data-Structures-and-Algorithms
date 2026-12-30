@@ -15,13 +15,12 @@ public:
         if(root==NULL) return 0;
         int lh = ht(root->left);
         int rh = ht(root->right);
+        if(lh==-1 || rh==-1) return -1;
+        if(abs(lh-rh)>1) return -1;
         return 1 + max(lh,rh);
     }
     bool isBalanced(TreeNode* root) {
-        if(root==NULL) return true;
-        int l = ht(root->left);
-        int r = ht(root->right);
-        if(abs(l-r) > 1) return false;
-        return isBalanced(root->left) && isBalanced(root->right);
+        if(ht(root) == -1) return false;
+        return true;
     }
 };
