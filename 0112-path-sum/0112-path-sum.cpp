@@ -11,12 +11,13 @@
  */
 class Solution {
 public:
-    bool hasPathSum(TreeNode* root, int targetSum) {
+    bool h(TreeNode* root,int sum,int targetSum){
         if(root==NULL) return false;
-        if(root->left==NULL && root->right==NULL){
-            return root->val==targetSum;
-        }
-        return hasPathSum(root->left,targetSum-root->val) ||
-        hasPathSum(root->right,targetSum-root->val);
+        sum+=root->val;
+        if(root->left==NULL && root->right==NULL) return sum==targetSum;
+        return h(root->left,sum,targetSum) || h(root->right,sum,targetSum);
+    }
+    bool hasPathSum(TreeNode* root, int targetSum) {
+        return h(root,0,targetSum);
     }
 };
