@@ -14,10 +14,14 @@ public:
     bool h(TreeNode* root,int sum,int targetSum){
         if(root==NULL) return false;
         sum+=root->val;
-        if(root->left==NULL && root->right==NULL) return sum==targetSum;
+        if(root->left==NULL && root->right==NULL){
+            return sum==targetSum;
+        }
         return h(root->left,sum,targetSum) || h(root->right,sum,targetSum);
+
     }
     bool hasPathSum(TreeNode* root, int targetSum) {
+        if(root==NULL) return false;
         return h(root,0,targetSum);
     }
 };
