@@ -11,21 +11,20 @@
  */
 class Solution {
 public:
-    void dfs(TreeNode* root,int currsum,int targetSum,vector<int> r,vector<vector<int>> &ans){
+    void dfs(TreeNode* root,int sum,int targetSum,vector<int> a,vector<vector<int>> &ans){
         if(root==NULL) return;
-        currsum+=root->val;
-        r.push_back(root->val);
-        if(root->left==NULL && root->right==NULL && currsum==targetSum){
-            ans.push_back(r);
+        sum+=root->val;
+        a.push_back(root->val);
+        if(root->left==NULL && root->right==NULL && sum==targetSum){
+                ans.push_back(a);
         }
-        dfs(root->left,currsum,targetSum,r,ans);
-        dfs(root->right,currsum,targetSum,r,ans);
-       
+        dfs(root->left,sum,targetSum,a,ans);
+        dfs(root->right,sum,targetSum,a,ans);
     }
     vector<vector<int>> pathSum(TreeNode* root, int targetSum) {
+        vector<int> a;
         vector<vector<int>> ans;
-        vector<int> r;
-        dfs(root,0,targetSum,r,ans);
+        dfs(root,0,targetSum,a,ans);
         return ans;
     }
 };
