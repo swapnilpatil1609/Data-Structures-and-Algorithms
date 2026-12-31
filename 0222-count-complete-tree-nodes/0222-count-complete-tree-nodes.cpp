@@ -11,16 +11,18 @@
  */
 class Solution {
 public:
-    int findLeftHeight(TreeNode* root){
-        int ht=0;
+    int lh(TreeNode* root){
+        if(root==NULL) return 0;
+        int ht = 0;
         while(root){
             ht++;
             root=root->left;
         }
         return ht;
     }
-    int findRightHeight(TreeNode* root){
-        int ht=0;
+    int rh(TreeNode* root){
+        if(root==NULL) return 0;
+        int ht = 0;
         while(root){
             ht++;
             root=root->right;
@@ -29,9 +31,9 @@ public:
     }
     int countNodes(TreeNode* root) {
         if(root==NULL) return 0;
-        int lh = findLeftHeight(root);
-        int rh = findRightHeight(root);
-        if(lh==rh) return (1<<lh) - 1;
+        int l = lh(root);
+        int r = rh(root);
+        if(l==r) return pow(2,l)-1;
         return 1 + countNodes(root->left) + countNodes(root->right);
     }
 };
