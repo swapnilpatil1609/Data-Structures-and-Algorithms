@@ -15,20 +15,22 @@ public:
         vector<vector<int>> ans;
         if(root==NULL) return ans;
         queue<TreeNode*> q;
+        bool flag = true;
         q.push(root);
-        bool LeftToRight = true;
         while(!q.empty()){
+            vector<int> level;
             int s = q.size();
-            vector<int> level(s);
             for(int i=0;i<s;i++){
                 TreeNode* temp = q.front();
                 q.pop();
-                int index = LeftToRight ? i : (s-1-i);
-                level[index]=temp->val;
+                level.push_back(temp->val);
                 if(temp->left) q.push(temp->left);
                 if(temp->right) q.push(temp->right);
             }
-            LeftToRight = !LeftToRight;
+            if(flag==false){
+                reverse(level.begin(),level.end());
+            }
+            flag=!flag;
             ans.push_back(level);
         }
         return ans;
